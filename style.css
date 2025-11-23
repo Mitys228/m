@@ -1,0 +1,62 @@
+.logo {
+    height: 100px;
+}
+
+.header {
+    padding: 15px;
+    text-align: center;
+    background-color: rgb(100, 100, 167)
+}
+.body {
+     background-color:gray;
+}
+.card {
+     background-color:white;
+     width: 400px;
+
+     padding: 15px;
+     margin: 0 auto;
+     border-radius: 10px;
+     box-shadow: 27px -23px 63px 83px rgba(12,18,77,0.75) inset;
+-webkit-box-shadow: 27px -23px 63px 83px rgba(12,18,77,0.75) inset;
+-moz-box-shadow: 27px -23px 63px 83px rgba(12,18,77,0.75) inset;
+}
+.card-img {
+    width: 100%;
+    border-radius: 10px;
+}
+.header {
+    margin-bottom: 50px;
+}
+.footer {
+    background-color: rgb(48, 48, 138);
+    padding: 50px;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.social {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s;
+}
+.social:hover {
+    background-color: yellow;
+    border-radius: 10px;
+}
+
+.card-img {
+    max-width: 100%;
+}
+
+body {
+     font-family: "Science Gothic", sans-serif;
+}
